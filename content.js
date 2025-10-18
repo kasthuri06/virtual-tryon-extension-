@@ -1,0 +1,1 @@
+console.log("Virtual Try-On content script loaded.");
